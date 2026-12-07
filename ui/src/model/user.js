@@ -35,6 +35,15 @@ export default {
     return _user;
   },
 
+  async logout() {
+    const response = await fetch('/api/logout', { method: 'POST' });
+    if (!response.ok) {
+      throw new Error('Unable to log out. Please try again.');
+    }
+    localStorage.removeItem('email');
+    _user = { email: '', id: '', votes: [] };
+  },
+
   get loggedIn() {
     return _user.email !== '';
   },

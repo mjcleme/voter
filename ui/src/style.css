@@ -44,6 +44,20 @@ a {
   width: min(100%, 40em);
 }
 
+.session-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-top: 1em;
+}
+
+.logout button {
+  cursor: pointer;
+  padding: 0.5em 0.75em;
+}
+
 .voting-help {
   margin-bottom: 0;
   color: #d3d3d3;

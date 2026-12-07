@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import userService from '../model/user.js';
+import LogoutButton from '../components/LogoutButton.jsx';
 
 export default function AdminView() {
   const [authorized, setAuthorized] = useState(false);
@@ -20,5 +21,5 @@ export default function AdminView() {
   }, [navigate]);
 
   if (error) return <p role="alert">{error} <Link to="/">Return to login</Link></p>;
-  return authorized ? <div className="admin"><h1>Secret Admin page</h1></div> : null;
+  return authorized ? <div className="admin"><LogoutButton /><h1>Secret Admin page</h1></div> : null;
 }

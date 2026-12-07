@@ -35,6 +35,11 @@ app.put('/api/login', async function (req, res) {
   }
 });
 
+app.post('/api/logout', (req, res) => {
+  res.clearCookie('voter', { httpOnly: true, sameSite: 'Strict', secure: true });
+  res.sendStatus(204);
+});
+
 app.get('/api/candidate', (req, res) => {
   DB.CandidateCol.find(function (error, candidate) {
     res.send({ candidate: candidate });

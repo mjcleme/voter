@@ -35,6 +35,7 @@ sequenceDiagram
 - Ability to select the question to decide
 - Display of choices
 - Ability to select, and change, top three choices
+- Log out to switch to another email
 - Totals from all users displayed in realtime
 - Ability for a user to lock in their top three
 - Results are persistently stored
