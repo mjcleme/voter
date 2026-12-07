@@ -1,4 +1,4 @@
-import candidateService from '@/model/candidate.js';
+import candidateService from './candidate.js';
 
 let _user = {
   email: '',
@@ -14,11 +14,14 @@ export default {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: email }),
       });
+      if (!response.ok) {
+        throw new Error('Unable to log in. Please try again.');
+      }
       _user = await response.json();
 
       localStorage.setItem('email', email);
     } else {
-      throw 'Invalid email for login';
+      throw new Error('Invalid email for login');
     }
   },
 
@@ -45,17 +48,30 @@ export default {
   },
 
   vote(candidateId, addVote) {
-    if (this.loggedIn) {
-      const prevVotedFor = _user.votes.includes(candidateId);
-      if (addVote && !prevVotedFor) {
-        if (_user.votes.length < 3) {
-          _user.votes.push(candidateId);
-          candidateService.vote(_user, candidateId, true);
-        }
-      } else if (!addVote && prevVotedFor) {
-        _user.votes = _user.votes.filter((c) => c !== candidateId);
-        candidateService.vote(_user, candidateId, false);
-      }
+    if (!this.loggedIn) {
+      return false;
     }
+
+    const prevVotedFor = _user.votes.includes(candidateId);
+    if (addVote && !prevVotedFor) {
+      if (_user.votes.length >= 3) {
+        return false;
+      }
+    } else if (addVote || !prevVotedFor) {
+      return true;
+    }
+
+    const previousVotes = _user.votes;
+    _user.votes = addVote
+      ? [...previousVotes, candidateId]
+      : previousVotes.filter((c) => c !== candidateId);
+    try {
+      candidateService.vote(_user, candidateId, addVote);
+    } catch (error) {
+      _user.votes = previousVotes;
+      throw error;
+    }
+
+    return true;
   },
 };

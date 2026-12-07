@@ -11,6 +11,7 @@ if (!config.userName) {
 
 const userSchema = new mongoose.Schema({
   email: String,
+  username: String,
   votes: [{ type: String }],
 });
 exports.UserCol = mongoose.model(_userCollectionName, userSchema);

@@ -7,12 +7,18 @@ const DB = require('./database.js');
 
 app.use(express.json());
 
-app.put('/api/login', function (req, res) {
+app.put('/api/login', async function (req, res) {
   const email = req.body.email;
+  if (typeof email !== 'string' || !/.+@.+\..+/.test(email)) {
+    return res.status(400).send({ message: 'Invalid email for login' });
+  }
 
-  DB.UserCol.findOne({ email: email }, async (error, user) => {
+  try {
+    let user = await DB.UserCol.findOne({ email: email });
     if (!user) {
-      user = await new DB.UserCol({ email: email, votes: [] }).save();
+      user = new DB.UserCol({ email: email, votes: [] });
+      user.username = `voter:${user._id}`;
+      await user.save();
     }
     // Set a cookie representing the logged in user.
     // We don't actually use this since we use localStorage instead,
@@ -23,7 +29,10 @@ app.put('/api/login', function (req, res) {
       secure: true,
     });
     res.send(user);
-  });
+  } catch (error) {
+    console.error('Login failed:', error);
+    res.status(500).send({ message: 'Unable to log in. Please try again.' });
+  }
 });
 
 app.get('/api/candidate', (req, res) => {
@@ -60,7 +69,7 @@ app.get('/api/version', (req, res) => {
 // Serve up our application UI
 app.use(express.static(path.join(__dirname, './public')));
 
-// If no API, or exact file, was found then return the Vue app
+// If no API, or exact file, was found then return the React app
 app.use((req, res) => {
   res.sendFile(path.join(__dirname, './public/index.html'));
 });

@@ -168,7 +168,9 @@ For this deliverable I used webSocket to update the votes on the frontend in rea
    cd ..
    ```
 
-1. Use the `deploy.sh` shell script to deploy Voter to an EC2 instance. You will need the PEM key in order to run the script.
+1. For local development, use Node.js 20.19+ within Node 20, or Node.js 22.12 or later. Start the backend with `node index.js`, then run `npm --prefix ui run serve`. Vite serves the React UI and proxies `/api` HTTP and WebSocket requests to the backend on port 4000.
+
+1. Use the `deploy.sh` shell script to build the React UI and deploy Voter to an EC2 instance. You will need the PEM key in order to run the script.
 
    ```sh
    ./deploy.sh -k ~/keys/yourkeyhere.pem -h yourdomainnamehere.click
