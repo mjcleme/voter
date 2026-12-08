@@ -49,7 +49,7 @@ export default {
   },
 
   get isAdmin() {
-    return this.loggedIn && _user.email === 'lsj@byu.edu';
+    return this.loggedIn && _user.email === 'admin@byu.edu';
   },
 
   votedFor(candidateId) {

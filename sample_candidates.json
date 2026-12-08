@@ -1,0 +1,34 @@
+{
+  "candidate": [
+    {
+      "name": "Alice Johnson",
+      "url": "https://example.com/alice",
+      "votes": 0,
+      "id": "alice"
+    },
+    {
+      "name": "Bob Smith",
+      "url": "https://example.com/bob",
+      "votes": 0,
+      "id": "bob"
+    },
+    {
+      "name": "Charlie Brown",
+      "url": "https://example.com/charlie",
+      "votes": 0,
+      "id": "charlie"
+    },
+    {
+      "name": "Diana Prince",
+      "url": "https://example.com/diana",
+      "votes": 0,
+      "id": "diana"
+    },
+    {
+      "name": "Eve Martinez",
+      "url": "https://example.com/eve",
+      "votes": 0,
+      "id": "eve"
+    }
+  ]
+}

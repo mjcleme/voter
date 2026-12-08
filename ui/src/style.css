@@ -34,6 +34,10 @@ a {
   color: #d77c16;
 }
 
+.success {
+  color: #76d77c;
+}
+
 .candidates {
   display: flex;
   align-items: center;
@@ -186,4 +190,96 @@ a {
   75% { height: 4em; width: 2.5em; }
   95% { height: 2em; width: 3.5em; }
   100% { top: 85%; height: 1em; width: 3em; }
+}
+
+/* Admin Dashboard Styles */
+.admin {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2em;
+}
+
+.admin h1 {
+  text-align: center;
+  margin-bottom: 2em;
+  font-size: 2.5em;
+}
+
+.admin h2 {
+  font-size: 1.8em;
+  margin-top: 2em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid #676a7b;
+  padding-bottom: 0.5em;
+}
+
+.upload-section,
+.votes-section {
+  background: rgb(89, 88, 106);
+  padding: 2em;
+  border-radius: 10px;
+  margin-bottom: 2em;
+}
+
+.upload-controls {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin: 1em 0;
+}
+
+#candidate-file {
+  display: none;
+}
+
+#candidate-file + label {
+  background: #484d67;
+  color: whitesmoke;
+  padding: 0.75em 1.5em;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid #676a7b;
+  transition: background 0.3s ease;
+}
+
+#candidate-file + label:hover {
+  background: #676a7b;
+}
+
+.votes-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgb(70, 69, 85);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.votes-table thead {
+  background: #484d67;
+}
+
+.votes-table th,
+.votes-table td {
+  padding: 1em;
+  text-align: left;
+  border-bottom: 1px solid #676a7b;
+}
+
+.votes-table th {
+  font-weight: bold;
+  color: #ffde69;
+}
+
+.votes-table tbody tr:hover {
+  background: #484d67;
+}
+
+.votes-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.votes-table td:nth-child(3) {
+  text-align: center;
+  font-weight: bold;
+  color: #ffde69;
 }

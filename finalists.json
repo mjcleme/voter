@@ -1,84 +1,21 @@
 {
   "candidate": [
     {
-      "name": "Howard Crawford",
-      "url": "https://startup.goplaytag.click",
+      "name": "foo bar",
+      "url": "https://foo.com",
       "votes": 0,
       "eval": 8,
       "notes": "Tag. Multiplayer tag. This is really well done. Always sending websocket message though even when not moving.",
       "id": 20008
     },
     {
-      "name": "Brandon Lantz",
-      "url": "https://startup.blantz.click",
+      "name": "Goo gle",
+      "url": "https://Google.click",
       "votes": 0,
       "eval": 8,
       "notes": "neighborhood. Tag the map for meetups and commenting. Pretty simple but fun.",
       "id": 20034
-    },
-    {
-      "name": "Broderick Johnson",
-      "url": "http://startup.officetalk.click",
-      "votes": 0,
-      "eval": 8,
-      "notes": "OfficeTalk. Multiple players in a voice chat and moving avatar around.",
-      "id": 20028
-    },
-    {
-      "name": "Benjamin DeGraff",
-      "url": "https://startup.vibecheckjukebox.click/",
-      "votes": 0,
-      "eval": 8,
-      "notes": "Vibe Check. Shared jukebox. chat. pulls songs from youtube. websocket seems to be working. I really like this.",
-      "id": 20011
-    },
-    {
-      "name": "James Davies",
-      "url": "https://startup.sodacap.space",
-      "votes": 0,
-      "eval": 8,
-      "notes": "Sodacap. Very clever. Twist on lemonade stand. tons of websocket messages flying by. updates leaderboard",
-      "id": 20010
-    },
-    {
-      "name": "Tyler Wilcock",
-      "url": "http://startup.crackedtyper.click",
-      "votes": 0,
-      "eval": 7,
-      "notes": "Cracked typer. Petty cool typing testing and leaderboard.",
-      "id": 20055
-    },
-    {
-      "name": "Jackson Passey",
-      "url": "https://startup.bracketbuilder.click",
-      "votes": 0,
-      "eval": 8,
-      "notes": "Bracket Builder. Really well done bracket builder.",
-      "id": 20041
-    },
-    {
-      "name": "Aaron Wood",
-      "url": "https://thequisling.online",
-      "votes": 0,
-      "eval": 9,
-      "notes": "The quisling. Need 5 players to play",
-      "id": 20056
-    },
-    {
-      "name": "Kaden Bradshaw",
-      "url": "https://startup.pantrypal.click",
-      "votes": 0,
-      "eval": 8,
-      "notes": "PantryPal. Nice friend request with websocket. create recipe and shopping list with AI. share recipes. This is pretty cool",
-      "id": 20002
-    },
-    {
-      "name": "Joseph Feldt",
-      "url": "https://startup.eyesonspace.click/",
-      "votes": 0,
-      "eval": 9,
-      "notes": "Explore the solar system. Uses Three.js.",
-      "id": 20051
     }
+    
   ]
 }

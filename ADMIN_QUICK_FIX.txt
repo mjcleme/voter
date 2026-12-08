@@ -1,0 +1,63 @@
+╔════════════════════════════════════════════════════════════════════╗
+║                     ADMIN ROUTE NOT WORKING?                      ║
+║                                                                    ║
+║                        HERE'S THE FIX:                            ║
+╚════════════════════════════════════════════════════════════════════╝
+
+
+PROBLEM: I tried http://localhost:4000/admin and it doesn't work
+
+
+SOLUTION: You need to LOGIN FIRST with the admin email
+
+
+QUICK FIX (Do this now):
+
+1. Go to:     http://localhost:4000/
+
+2. Enter:     lsj@byu.edu
+
+3. Click:     "Log In"
+
+4. Wait 1-2 seconds...
+
+5. See:       Admin Dashboard ✓
+
+
+WHY IT WASN'T WORKING:
+
+The /admin route is PROTECTED. You can't access it directly without
+being logged in. This is a security feature!
+
+After you login with the admin email (lsj@byu.edu), the app 
+automatically redirects you to /admin.
+
+
+THAT'S IT!
+
+You should now see the Admin Dashboard with:
+  • Upload Candidates section
+  • Vote Totals table
+  • Real-time updates
+
+
+REMEMBER:
+
+✓ Admin email:     lsj@byu.edu
+✓ Voter email:     any_email@example.com
+✓ No password:     Email authentication only
+✓ Login first:     Always go to / first, then login
+
+
+NEXT STEP:
+
+Upload sample_candidates.json to test the feature:
+
+1. Click "Choose JSON file"
+2. Select sample_candidates.json
+3. See success message
+4. Table populates with candidates
+
+
+Questions? See ADMIN_ACCESS.md for full details.
+

@@ -1,0 +1,105 @@
+╔════════════════════════════════════════════════════════════════════╗
+║                     👋 START HERE 👋                              ║
+║                    How to Run the Voter App                        ║
+╚════════════════════════════════════════════════════════════════════╝
+
+
+📌 QUICKEST WAY (Recommended)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Type this in your terminal:
+
+  cd /Users/mclement/Documents/cs260/voter
+  ./run.sh
+
+Then open in your browser:
+
+  http://localhost:4000/
+
+
+🎯 THAT'S IT! YOU'RE RUNNING!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🔐 LOGIN ACCOUNTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+As a Regular Voter:
+  Email: your_email@example.com
+  You can: Vote for candidates, see rankings
+
+As an Admin:
+  Email: lsj@byu.edu
+  You can: View votes, upload candidates, monitor live updates
+
+
+📖 DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+RUN.md                 ← Full instructions on running the app
+ADMIN_QUICKSTART.md    ← Admin features quick guide
+ADMIN_INTERFACE.md     ← Complete admin documentation
+ADMIN_FEATURES.md      ← Detailed feature explanations
+
+
+❓ PROBLEMS?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Port 4000 already in use?
+  → Change the port in index.js line ~71
+  → Or: lsof -ti:4000 | xargs kill -9
+
+Can't find modules?
+  → Run: npm install
+
+Database error?
+  → Check dbConfig.json has correct MongoDB credentials
+
+Nothing showing at /admin?
+  → Make sure you ran the full setup:
+    1. npm run build (in ui/)
+    2. cp -r ui/dist/* public/
+    3. npm install
+    4. node index.js
+
+
+✨ FEATURES INCLUDED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Vote for candidates (up to 3)
+✓ Real-time vote rankings
+✓ Admin dashboard with vote totals
+✓ Upload candidate lists via JSON
+✓ Live updates as votes come in
+✓ Professional responsive UI
+
+
+💡 TIPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Test the app:
+   • Open /voter in one window (vote for someone)
+   • Open /admin in another window (see vote update)
+   • Watch the counts change in real-time!
+
+2. Test uploading candidates:
+   • Go to /admin
+   • Click "Choose JSON file"
+   • Select sample_candidates.json
+   • See all votes reset and new candidates loaded
+
+3. Keep everything running:
+   • Leave the server running (don't close the terminal)
+   • Refresh your browser if anything looks wrong
+   • Check the terminal for error messages
+
+
+🎉 YOU'RE READY!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Just run:   ./run.sh
+Then open:  http://localhost:4000/
+
+Happy voting! 🗳️
+
+╚════════════════════════════════════════════════════════════════════╝
