@@ -93,6 +93,28 @@ export default function AdminView() {
     event.target.value = '';
   };
 
+  const handleDownloadVotes = () => {
+    const voteData = {
+      timestamp: new Date().toISOString(),
+      totalCandidates: candidates.length,
+      candidates: candidates.map((c) => ({
+        id: c.id,
+        name: c.name,
+        ranking: c.ranking || null,
+        votes: c.votes,
+      })),
+    };
+
+    const jsonString = JSON.stringify(voteData, null, 2);
+    const blob = new Blob([jsonString], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `votes_${new Date().toISOString().split('T')[0]}.json`;
+    link.click();
+    URL.revokeObjectURL(url);
+  };
+
   if (error) return <p role="alert">{error} <Link to="/">Return to login</Link></p>;
 
   if (!authorized) {
@@ -120,7 +142,14 @@ export default function AdminView() {
       </section>
 
       <section className="votes-section">
-        <h2>Candidate Vote Totals</h2>
+        <div className="votes-header">
+          <h2>Candidate Vote Totals</h2>
+          {candidates.length > 0 && (
+            <button onClick={handleDownloadVotes} className="download-btn">
+              Download Results
+            </button>
+          )}
+        </div>
         {loading ? (
           <p>Loading candidates...</p>
         ) : candidates.length === 0 ? (

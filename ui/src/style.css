@@ -283,3 +283,37 @@ a {
   font-weight: bold;
   color: #ffde69;
 }
+
+.votes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5em;
+}
+
+.votes-header h2 {
+  margin: 0;
+  flex: 1;
+}
+
+.download-btn {
+  background: #484d67;
+  color: #ffde69;
+  padding: 0.75em 1.5em;
+  border: 2px solid #ffde69;
+  border-radius: 5px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.download-btn:hover {
+  background: #ffde69;
+  color: #484d67;
+}
+
+.download-btn:active {
+  transform: scale(0.98);
+}
