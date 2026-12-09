@@ -1,21 +1,94 @@
 {
   "candidate": [
     {
-      "name": "foo bar",
-      "url": "https://foo.com",
+      "name": "Parker Anderson",
+      "url": "https://startup.plug-world.com",
       "votes": 0,
       "eval": 8,
-      "notes": "Tag. Multiplayer tag. This is really well done. Always sending websocket message though even when not moving.",
-      "id": 20008
+      "notes": "Liquid Notes: Deepen your roots of knowledge",
+      "id": 20009
+    },
+     {
+      "name": "Leif Creer",
+      "url": "https://startup.8020game.online/home",
+      "votes": 0,
+      "eval": 8,
+      "notes": "8020 game",
+      "id": 20010
     },
     {
-      "name": "Goo gle",
-      "url": "https://Google.click",
+      "name": "Emeline DeGiulio",
+      "url": "https://startup.chat260.click",
       "votes": 0,
       "eval": 8,
-      "notes": "neighborhood. Tag the map for meetups and commenting. Pretty simple but fun.",
+      "notes": "Learn a language by actually talking",
+      "id": 20011
+    },
+    {
+      "name": "Jamin Easton",
+      "url": "https://startup.invisiblehand.click/main",
+      "votes": 0,
+      "eval": 8,
+      "notes": "datascience site to show where businesses and services are most needed",
       "id": 20034
+    },
+    {
+      "name": "Tabitha Harston",
+      "url": "https://startup.studybuddy.click/",
+      "votes": 0,
+      "eval": 8,
+      "notes": "Learn a language by actually talking",
+      "id": 20012
+    },
+    {
+      "name": "Faith Kirkham",
+      "url": "https://startup.dice260.click/",
+      "votes": 0,
+      "eval": 8,
+      "notes": "Dice Duel",
+      "id": 20013
+    },
+    {
+      "name": "Zoey Later",
+      "url": "https://startup.tunecatcher.org",
+      "votes": 0,
+      "eval": 8,
+      "notes": "Tune Catcher",
+      "id": 20014
+    },
+    {
+      "name": "Curtis Lingwall",
+      "url": "https://startup.curtislingwall.click/",
+      "votes": 0,
+      "eval": 8,
+      "notes": "Learn to recognize notes by ear",
+      "id": 20015
+    },
+    {
+      "name": "Sanford Reynolds",
+      "url": "https://startup.echoignition.click/",
+      "votes": 0,
+      "eval": 8,
+      "notes": "Echo Ignition game",
+      "id": 20016
+    },
+     {
+      "name": "Alexander Rollins",
+      "url": "https://startup.spendhorizon.bid",
+      "votes": 0,
+      "eval": 8,
+      "notes": "A clearer view of your finances",
+      "id": 20017
+    },
+    {
+      "name": "Natasha Burkart",
+      "url": "",
+      "votes": 0,
+      "eval": 8,
+      "notes": "household recipe app",
+      "id": 20008
     }
+    
     
   ]
 }
